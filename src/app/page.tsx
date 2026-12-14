@@ -15,7 +15,6 @@ export default function HomePage() {
   return (
     <>
       <HeroSection />
-      <MarqueeBar />
 
       {/* Clinic Philosophy / Intro Statement */}
       <section className="bg-white py-16 sm:py-20">
